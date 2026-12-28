@@ -5,7 +5,7 @@
 [![Latest Release](https://img.shields.io/github/v/release/Klintrup/check_gmirror)](https://github.com/Klintrup/check_gmirror/releases)
 [![Contributors](https://img.shields.io/github/contributors-anon/Klintrup/check_gmirror)](https://github.com/Klintrup/check_gmirror/graphs/contributors)
 [![Issues](https://img.shields.io/github/issues/Klintrup/check_gmirror)](https://github.com/Klintrup/check_gmirror/issues)
-[![build](https://img.shields.io/github/actions/workflow/status/Klintrup/check_gmirror/lint-shell.yml)](https://github.com/Klintrup/check_gmirror/actions/workflows/lint-shell.yml)
+[![build](https://img.shields.io/github/actions/workflow/status/Klintrup/check_gmirror/lint.yml)](https://github.com/Klintrup/check_gmirror/actions/workflows/lint.yml)
 
 This is a Nagios/NRPE check script designed to monitor the status of gmirror volumes on a system. If any volumes are found to be in a failed state, the script will output the names of these volumes.
 
