@@ -16,7 +16,11 @@
     "camcontrol",
     "devlist",
     "systemcalls",
+    "gmirror",
     "devicestring",
-    "soren"
+    "soren",
+    "Søren",
+    "ERRORSTRING",
+    "OKSTRING"
   ]
 }

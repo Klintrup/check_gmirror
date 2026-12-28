@@ -21,7 +21,7 @@ If one or more email addresses are specified, the script will send an email in c
 
 `gm3: DEGRADED / gm0: rebuilding / gm1: ok / gm2: ok`
 
-Failed/rebuilding volumes will always be first in the output string, to help diagnose the problem when recieving the output via pager/sms.
+Failed/rebuilding volumes will always be first in the output string, to help diagnose the problem when receiving the output via pager/sms.
 
 ### Output Examples
 
@@ -33,7 +33,7 @@ Failed/rebuilding volumes will always be first in the output string, to help dia
 | starting      | The geom device is currently starting, you shouldn't see this and will return an unknown code to nagios                                                                    |
 | unknown state | Volume is in an unknown state. Please report this to me (github at klintrup.dk) so I can update the script. Include the following output. `gmirror status`, `gmirror list` |
 
-## Compability
+## Compatibility
 
 The script should work on any FreeBSD platform until gmirror changes input/output syntax, I have tested the script on the following platforms
 
