@@ -5,7 +5,7 @@
 [![Latest Release](https://img.shields.io/github/v/release/Klintrup/check_gmirror)](https://github.com/Klintrup/check_gmirror/releases)
 [![Contributors](https://img.shields.io/github/contributors-anon/Klintrup/check_gmirror)](https://github.com/Klintrup/check_gmirror/graphs/contributors)
 [![Issues](https://img.shields.io/github/issues/Klintrup/check_gmirror)](https://github.com/Klintrup/check_gmirror/issues)
-[![build](https://img.shields.io/github/actions/workflow/status/Klintrup/check_gmirror/lint-shell.yml)](https://github.com/Klintrup/check_gmirror/actions/workflows/lint-shell.yml)
+[![build](https://img.shields.io/github/actions/workflow/status/Klintrup/check_gmirror/lint.yml)](https://github.com/Klintrup/check_gmirror/actions/workflows/lint.yml)
 
 This is a Nagios/NRPE check script designed to monitor the status of gmirror volumes on a system. If any volumes are found to be in a failed state, the script will output the names of these volumes.
 
@@ -21,19 +21,19 @@ If one or more email addresses are specified, the script will send an email in c
 
 `gm3: DEGRADED / gm0: rebuilding / gm1: ok / gm2: ok`
 
-Failed/rebuilding volumes will always be first in the output string, to help diagnose the problem when recieving the output via pager/sms.
+Failed/rebuilding volumes will always be first in the output string, to help diagnose the problem when receiving the output via pager/sms.
 
 ### Output Examples
 
 | output        | description                                                                                                                                                                |
-|---------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | ok            | The device is reported as ok by gmirror                                                                                                                                    |
 | DEGRADED      | The volume is degraded, it's still working but without the safety of RAID, and in some cases with severe performance loss.                                                 |
 | rebuilding    | The RAID is rebuilding, will return to OK when done. Expect performance degradation while volume is rebuilding.                                                            |
 | starting      | The geom device is currently starting, you shouldn't see this and will return an unknown code to nagios                                                                    |
 | unknown state | Volume is in an unknown state. Please report this to me (github at klintrup.dk) so I can update the script. Include the following output. `gmirror status`, `gmirror list` |
 
-## Compability
+## Compatibility
 
 The script should work on any FreeBSD platform until gmirror changes input/output syntax, I have tested the script on the following platforms
 
